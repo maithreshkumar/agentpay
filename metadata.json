@@ -1,0 +1,6 @@
+{
+  "name": "AI Payment Firewall",
+  "description": "An enterprise-grade security product sitting between AI agents and financial systems to govern, score, and secure automated transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
